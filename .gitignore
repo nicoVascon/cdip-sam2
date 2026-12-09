@@ -1,0 +1,12 @@
+checkpoints/*.pt
+YOLO_Checkpoints/*
+
+*.pyc
+# CDIP: local environments, outputs and scratch files
+venv/
+venv_*/
+results/
+.vscode/
+__pycache__/
+oi.py
+oi.sh
